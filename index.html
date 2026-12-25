@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#101318">
+  <meta name="description" content="Explore, validate and compare JSON locally without changing large numeric values.">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <title>JsonVista · Local JSON workspace</title>
+  <link rel="icon" type="image/svg+xml" href="./assets/mark.svg">
+  <link rel="stylesheet" href="./src/style.css">
+  <script type="module" src="./src/app.js"></script>
+</head>
+<body>
+  <a class="skip" href="#studio" data-text="Skip to workspace">Skip to workspace</a>
+  <header class="masthead">
+    <div class="frame bar">
+      <div class="brand"><img width="34" height="34" src="./assets/mark.svg" alt=""><strong>JsonVista<span>.</span></strong></div>
+      <span class="brand-caption" data-text="ONCILLA LAB / 02">ONCILLA LAB / 02</span>
+      <div class="top-tools">
+        <span class="private"><i></i><span data-text="LOCAL ONLY">LOCAL ONLY</span></span>
+        <button id="language" type="button" class="button secondary language" aria-label="Switch to Russian">RU</button>
+        <button id="demo" type="button" class="button secondary" data-text="Load demo">Load demo</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="frame main" id="studio">
+    <header class="intro">
+      <div>
+        <p class="eyebrow"><i></i><span data-text="STRUCTURE / DATA">STRUCTURE / DATA</span></p>
+        <h1 data-text="JSON workspace">JSON workspace</h1>
+        <p class="subtitle" data-text="Navigate, compare, and format without sending your files anywhere.">Navigate, compare, and format without sending your files anywhere.</p>
+      </div>
+      <div class="mode-pick" role="group" data-label="Workspace mode" aria-label="Workspace mode">
+        <button id="mode-explore" type="button" aria-pressed="true"><span aria-hidden="true">⌘</span><span data-text="Explore">Explore</span></button>
+        <button id="mode-compare" type="button" aria-pressed="false"><span aria-hidden="true">⇄</span><span data-text="Compare">Compare</span></button>
+      </div>
+    </header>
+
+    <section class="summary" data-label="JSON summary" aria-label="JSON summary">
+      <div><span class="tiny" id="label-nodes" data-text="VALUES">VALUES</span><strong id="metric-nodes">0</strong><small id="metric-note-nodes" data-text="including containers">including containers</small></div>
+      <div><span class="tiny" id="label-keys" data-text="OBJECT KEYS">OBJECT KEYS</span><strong id="metric-keys">0</strong><small id="metric-note-keys" data-text="across all objects">across all objects</small></div>
+      <div><span class="tiny" id="label-depth" data-text="MAX DEPTH">MAX DEPTH</span><strong id="metric-depth">0</strong><small id="metric-note-depth" data-text="root = 0">root = 0</small></div>
+      <div><span class="tiny" id="label-bytes" data-text="SOURCE SIZE">SOURCE SIZE</span><strong id="metric-bytes">0</strong><small id="metric-note-bytes" data-text="UTF-8">UTF-8</small></div>
+    </section>
+
+    <div class="desk">
+      <section class="panel source-panel" aria-labelledby="source-heading">
+        <div class="panel-heading"><span class="panel-mark" aria-hidden="true">{ }</span><div><h2 id="source-heading" data-text="Source editor">Source editor</h2><p data-text="Paste text or open a JSON file">Paste text or open a JSON file</p></div></div>
+        <details id="source-a" class="source" open>
+          <summary><span class="source-key">A</span><span class="source-name" id="name-a" title="">overview-a.json</span><span id="state-a" class="source-state"></span></summary>
+          <div class="source-body">
+            <label class="sr-only" for="json-a" data-text="JSON source A">JSON source A</label>
+            <textarea spellcheck="false" autocomplete="off" autocapitalize="off" id="json-a" aria-describedby="error-a" rows="12"></textarea>
+            <p class="source-error" role="alert" id="error-a" hidden></p>
+            <div class="source-actions">
+              <label class="button secondary file-label" for="file-a"><span data-text="Open file">Open file</span><input id="file-a" type="file" accept=".json,application/json,text/plain" class="sr-only" data-label="Open source A" aria-label="Open source A"></label>
+              <button id="format-a" class="button secondary" type="button" data-text="Format">Format</button>
+              <button id="validate-a" class="button primary" type="button" data-text="Validate">Validate</button>
+            </div>
+          </div>
+        </details>
+        <details id="source-b" class="source" open hidden>
+          <summary><span class="source-key second">B</span><span class="source-name" id="name-b" title="">overview-b.json</span><span id="state-b" class="source-state"></span></summary>
+          <div class="source-body">
+            <label class="sr-only" for="json-b" data-text="JSON source B">JSON source B</label>
+            <textarea spellcheck="false" autocomplete="off" autocapitalize="off" id="json-b" aria-describedby="error-b" rows="10"></textarea>
+            <p class="source-error" role="alert" id="error-b" hidden></p>
+            <div class="source-actions">
+              <label class="button secondary file-label" for="file-b"><span data-text="Open file">Open file</span><input id="file-b" type="file" accept=".json,application/json,text/plain" class="sr-only" data-label="Open source B" aria-label="Open source B"></label>
+              <button id="format-b" class="button secondary" type="button" data-text="Format">Format</button>
+              <button id="validate-b" class="button primary" type="button" data-text="Validate">Validate</button>
+            </div>
+          </div>
+        </details>
+        <div class="source-footer">
+          <label class="indent"><span data-text="Indent">Indent</span> <select id="indent" data-label="JSON indentation" aria-label="JSON indentation"><option value="2" data-text="2 spaces">2 spaces</option><option value="4" data-text="4 spaces">4 spaces</option><option value="0" data-text="Minified">Minified</option></select></label>
+          <button id="save-a" type="button" class="button secondary" data-text="Save JSON">Save JSON</button>
+          <button id="save-b" type="button" class="button secondary" data-text="Save B" hidden>Save B</button>
+        </div>
+      </section>
+
+      <section class="panel navigator" aria-labelledby="nav-title">
+        <div class="panel-heading"><span class="panel-mark mint" aria-hidden="true">⌘</span><div><h2 id="nav-title">JSON tree</h2><p id="nav-caption">Navigate the source structure</p></div><div class="nav-actions margin-auto" id="compare-tools" hidden><button id="swap" type="button" class="button secondary" data-text="Swap">Swap</button><button id="compare-run" type="button" class="button primary" data-text="Compare A → B">Compare A → B</button></div></div>
+        <div class="filters">
+          <label class="search-wrap"><span aria-hidden="true">⌕</span><input id="search" type="search" placeholder="Search keys or values…" aria-label="Search tree"></label>
+          <label><span class="sr-only" id="filter-label">Filter by type</span><select id="type-filter" aria-labelledby="filter-label"></select></label>
+        </div>
+        <div class="tree-toolbar">
+          <span id="results"></span>
+          <div class="tree-toolbar-actions">
+            <div id="tree-tools">
+              <button id="expand" class="quiet" type="button" data-text="Expand">Expand</button>
+              <button id="collapse" class="quiet" type="button" data-text="Collapse">Collapse</button>
+            </div>
+            <button id="inspect-jump" class="quiet inspect-jump" type="button" data-text="Inspect">Inspect</button>
+          </div>
+        </div>
+        <div id="tree-scroll" class="tree-scroll" tabindex="0" role="region" aria-labelledby="nav-title">
+          <ul id="rows" class="rows"></ul>
+          <p id="empty" class="empty" hidden></p>
+        </div>
+        <div class="pager" id="pager" hidden>
+          <button id="prev" type="button" class="button secondary" data-text="Previous">Previous</button>
+          <span id="pages"></span>
+          <button id="next" type="button" class="button secondary" data-text="Next">Next</button>
+        </div>
+      </section>
+
+      <section class="panel inspector" aria-labelledby="inspect-title">
+        <div class="panel-heading"><span class="panel-mark" aria-hidden="true">◎</span><div><h2 id="inspect-title" tabindex="-1" data-text="Inspector">Inspector</h2><p id="inspect-caption">Selected value</p></div></div>
+        <div id="inspection" class="inspection">
+          <p class="empty" data-text="Select a value to inspect it.">Select a value to inspect it.</p>
+        </div>
+      </section>
+    </div>
+
+    <footer class="privacy"><span aria-hidden="true">◈</span> <span data-text="Data lives in this tab’s memory. Reloading starts with the demo.">Data lives in this tab’s memory. Reloading starts with the demo.</span><span class="limit-text" data-text="2 MiB per file · no account">2 MiB per file · no account</span></footer>
+    <p id="announce" class="sr-only" role="status" aria-live="polite"></p>
+    <p id="toast" class="toast" hidden></p>
+    <noscript><p data-text="JsonVista needs JavaScript to parse JSON locally.">JsonVista needs JavaScript to parse JSON locally.</p></noscript>
+  </main>
+
+  <dialog id="copy-dialog" aria-labelledby="copy-title">
+    <div class="dialog-body">
+      <h2 id="copy-title" data-text="Copy text">Copy text</h2>
+      <p data-text="Automatic copying is unavailable. Select and copy the text below.">Automatic copying is unavailable. Select and copy the text below.</p>
+      <textarea id="copy-buffer" readonly aria-labelledby="copy-title" rows="7"></textarea>
+      <button id="copy-close" type="button" class="button secondary" data-text="Close">Close</button>
+    </div>
+  </dialog>
+</body>
+</html>

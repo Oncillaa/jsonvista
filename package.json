@@ -1,0 +1,15 @@
+{
+  "name": "jsonvista",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A local JSON tree, validator, formatter and structural compare tool that preserves numeric lexemes.",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test",
+    "start": "node server.mjs"
+  }
+}

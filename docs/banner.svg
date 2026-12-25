@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="336" viewBox="0 0 1200 336" role="img" aria-labelledby="name description">
+  <title id="name">JsonVista</title>
+  <desc id="description">A mint and charcoal illustration of a JSON document tree with a large exact number.</desc>
+  <defs>
+    <pattern id="grid" width="27" height="27" patternUnits="userSpaceOnUse"><path d="M27 0H0V27" fill="none" stroke="#28393e"/></pattern>
+    <linearGradient id="fade"><stop stop-color="#101318"/><stop offset="63%" stop-color="#101318" stop-opacity=".2"/><stop offset="100%" stop-color="#101318" stop-opacity=".08"/></linearGradient>
+  </defs>
+  <rect x="1" y="1" width="1198" height="334" rx="18" fill="#101318" stroke="#33454a" stroke-width="2"/>
+  <rect x="465" y="13" width="720" height="310" rx="14" fill="url(#grid)" opacity=".7"/>
+  <path d="M462 13h725v310H462z" fill="url(#fade)"/>
+  <rect x="62" y="43" width="36" height="36" rx="8" fill="#203634" stroke="#46625c"/>
+  <path d="M77 50h-4c-2 0-3 1-3 3v4c0 2-1 4-3 4 2 0 3 2 3 4v4c0 2 1 3 3 3h4m7-22h4c2 0 3 1 3 3v4c0 2 1 4 3 4-2 0-3 2-3 4v4c0 2-1 3-3 3h-4m-7-11h7m-3.5-3.5v7" fill="none" stroke="#c1ecdf" stroke-width="1.5" stroke-linecap="round"/>
+  <text x="111" y="65" fill="#99b8b2" font-family="ui-monospace,monospace" font-size="12" letter-spacing="3">ONCILLA LAB / 02</text>
+  <text x="57" y="166" fill="#eef5f2" font-family="system-ui,sans-serif" font-size="82" font-weight="720" letter-spacing="-5.5">JsonVista<tspan fill="#bceadb">.</tspan></text>
+  <text x="65" y="212" fill="#afbec1" font-family="system-ui,sans-serif" font-size="19">A local JSON workspace.</text>
+  <path d="M64 253h420" stroke="#3a4b4d"/>
+  <text x="65" y="278" fill="#a2c2bb" font-family="ui-monospace,monospace" font-size="11" letter-spacing="2">EXPLORE / VALIDATE / COMPARE</text>
+
+  <rect x="560" y="58" width="566" height="221" rx="11" fill="#1a2127" stroke="#526962"/>
+  <path d="M560 100h566m-370 0v179" fill="none" stroke="#394a4e"/>
+  <g fill="#89adab"><circle cx="581" cy="79" r="3"/><circle cx="592" cy="79" r="3"/><circle cx="603" cy="79" r="3"/></g>
+  <text x="620" y="83" fill="#abc7c0" font-family="ui-monospace,monospace" font-size="10" letter-spacing="1.2">STRUCTURE EXPLORER</text>
+  <g fill="#bed7ce" font-family="ui-monospace,monospace" font-size="12">
+    <text x="579" y="129">$ · root</text>
+    <text x="596" y="153">"workspace"</text>
+    <text x="596" y="177">"theme"</text>
+    <text x="596" y="201">"limits"</text>
+    <text x="613" y="225">"maxItems"</text>
+    <text x="613" y="249">"dailyQuota"</text>
+  </g>
+  <path d="M583 139v107m0-97h8m-8 24h8m-8 24h8m10 11v35m0-23h9m-9 24h9" fill="none" stroke="#506760"/>
+  <rect x="568" y="232" width="181" height="24" rx="4" fill="#3c6357" fill-opacity=".29" stroke="#45685d"/>
+  <text x="772" y="127" fill="#a6bbb8" font-family="ui-monospace,monospace" font-size="9" letter-spacing="1.8">JSON POINTER</text>
+  <rect x="772" y="138" width="337" height="31" rx="5" fill="#12191e" stroke="#394c4d"/>
+  <text x="784" y="159" fill="#bceadb" font-family="ui-monospace,monospace" font-size="12">/limits/dailyQuota</text>
+  <text x="772" y="197" fill="#a6bbb8" font-family="ui-monospace,monospace" font-size="9" letter-spacing="1.8">EXACT NUMBER</text>
+  <rect x="772" y="208" width="337" height="37" rx="5" fill="#151a20" stroke="#594d38"/>
+  <text x="784" y="232" fill="#f3cb93" font-family="ui-monospace,monospace" font-size="14">9007199254740993</text>
+</svg>
