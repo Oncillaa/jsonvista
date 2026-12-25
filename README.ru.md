@@ -1,6 +1,6 @@
 <div align="center">
 
-**[Открыть приложение онлайн →](https://oncillaa.github.io/apps/jsonvista/)** · [Скачать](https://github.com/Oncillaa/jsonvista/releases)
+**[Открыть приложение онлайн →](https://oncillaa.github.io/apps/jsonvista/)** · [Скачать](https://github.com/Oncillaa/jsonvista/releases) · [Все 15 без установки](https://github.com/Oncillaa/oncilla-offline-studio/releases/tag/v1.1.0)
 
 <img src="docs/banner.svg" width="100%" alt="JsonVista · Локальная рабочая область JSON">
 
