@@ -1,8 +1,9 @@
+![JsonVista — Oncilla Digital Archive, illustrative cover](docs/brand/cover.jpg)
+
 <div align="center">
 
 **[Открыть приложение онлайн →](https://oncillaa.github.io/apps/jsonvista/)** · [Скачать](https://github.com/Oncillaa/jsonvista/releases) · [Все 15 без установки](https://github.com/Oncillaa/oncilla-offline-studio/releases/tag/v1.1.0)
 
-<img src="docs/banner.svg" width="100%" alt="JsonVista · Локальная рабочая область JSON">
 
 [English](README.md) · [Запуск](#запуск) · [Сравнение](docs/compare.png) · [Мобильный экран](docs/mobile.png) · [MIT](LICENSE)
 
