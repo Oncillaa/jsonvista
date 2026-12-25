@@ -1,5 +1,7 @@
 <div align="center">
 
+**[Open the app online →](https://oncillaa.github.io/apps/jsonvista/)** · [Downloads](https://github.com/Oncillaa/jsonvista/releases)
+
 <img src="docs/banner.svg" width="100%" alt="JsonVista · A local JSON workspace">
 
 [Русский](README.ru.md) · [Run locally](#run-locally) · [Comparison](docs/compare.png) · [Mobile screenshot](docs/mobile.png) · [MIT](LICENSE)
