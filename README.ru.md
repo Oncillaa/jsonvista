@@ -1,4 +1,4 @@
-![JsonVista — Oncilla Digital Archive, illustrative cover](docs/brand/cover.jpg)
+![JsonVista · ONCILLA Night Lab](docs/brand/cover.jpg)
 
 <div align="center">
 

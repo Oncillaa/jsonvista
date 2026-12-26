@@ -12,6 +12,8 @@ const routes = new Map([
   ['/src/demo.js', ['src/demo.js', js]],
   ['/src/i18n.js', ['src/i18n.js', js]],
   ['/src/style.css', ['src/style.css', 'text/css; charset=utf-8']],
+  ['/assets/rainline-hero.jpg', ['assets/rainline-hero.jpg', 'image/jpeg; charset=utf-8']],
+  ['/assets/rainline-loop.webp', ['assets/rainline-loop.webp', 'image/webp; charset=utf-8']],
   ['/assets/mark.svg', ['assets/mark.svg', 'image/svg+xml']],
 ]);
 const raw = process.env.PORT ?? '8788';
